@@ -12,7 +12,11 @@
 - **Yerel müzik ve video**. Dosyaları aç, klasöründe ara ve kaldığın yerden devam et.
 - **Her Şey Player**. Desteklenen Spotify ve tarayıcı oturumlarını denetle. Yıldız sesi izler, uygun kapak sağlandığında renkleri parçaya uyum sağlar.
 - **Dönüştür**. Desteklenen ses, video ve görselleri başka biçimlerde kaydet.
-- **Güncellemeler**. Yeni kararlı sürümler GitHub üzerinden denetlenir. İndirme ilerlemesi dönen yıldızın altında gösterilir.
+- **Spotify araması**. Şarkı, sanatçı veya çalma listesi ara. Eşleşen listelerin üstte, şarkılar albüm kapaklarıyla hemen altında görünür. Liste simgesine basarak parçaları görebilirsin.
+
+## Güncelleme
+
+En yeni Windows kurulumunu [sürümler sayfasından](https://github.com/kaanoztas01/style-player-releases/releases/latest) indirip çalıştır. Uygulama içi güncelleme yalnızca özel dağıtım kanalına erişimi olan hesaplarda çalışır.
 
 ## Kurulum
 
